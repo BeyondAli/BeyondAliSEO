@@ -1,0 +1,837 @@
+[
+ {
+  "id": "medium.com",
+  "name": "Medium",
+  "website_url": "https://medium.com/",
+  "posting_url": "https://medium.com/",
+  "kind": "article",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://help.medium.com/hc/en-us/articles/225168028-Using-Medium",
+   "https://help.medium.com/hc/en-us/articles/225168768-Writing-and-publishing-your-first-story",
+   "https://help.medium.com/hc/en-us/articles/360006362473-Medium-s-Distribution-Guidelines-How-curators-review-stories-for-Boost-General-and-Network-Distribution"
+  ],
+  "how_to_post": [
+   "Create a free account and choose Write.",
+   "Add the title, readable sections, your own examples and accurate author details.",
+   "Choose a public story, review topic tags and publish only after the author approves it."
+  ],
+  "link_guidance": "Use a contextual reference where useful. Check the live link attributes; Medium distribution is separate from external indexing.",
+  "eligibility": "Human authorship and original insight matter. Pure promotion and AI-generated material face distribution restrictions; review its current AI policy.",
+  "fit_note": "A useful explanatory article for readers exploring the topic.",
+  "article_angle": "What {audience} should know before choosing {topic}",
+  "readiness": "start",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "substack.com",
+  "name": "Substack",
+  "website_url": "https://substack.com/",
+  "posting_url": "https://substack.com/signup",
+  "kind": "newsletter",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost"
+  ],
+  "how_to_post": [
+   "Create a publication with an accurate author identity.",
+   "Write a post and choose free/public access.",
+   "Preview web and email versions; publish or schedule after approval."
+  ],
+  "link_guidance": "Link to the source guide where it supports the issue. Keep the web version publicly accessible.",
+  "eligibility": "Free publishing is separate from paid subscriptions. Only send email to legitimately subscribed readers.",
+  "fit_note": "Best when the business can maintain a useful recurring series.",
+  "article_angle": "A practical field note on {topic} for {audience}",
+  "readiness": "start",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "dev.to",
+  "name": "DEV Community",
+  "website_url": "https://dev.to/",
+  "posting_url": "https://dev.to/new",
+  "kind": "article",
+  "topics": [
+   "technology",
+   "software",
+   "developer"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://dev.to/help/writing-editing-scheduling",
+   "https://dev.to/help/organizations",
+   "https://dev.to/terms"
+  ],
+  "how_to_post": [
+   "Create an author account or join the real organization.",
+   "Open the editor and write a reproducible technical article with relevant tags.",
+   "If syndicating your own published article, set its canonical URL; preview and publish."
+  ],
+  "link_guidance": "Use a relevant documentation, code or tutorial link. A canonical tag is not a promise that one version will rank.",
+  "eligibility": "Choose a developer topic with substance; review current community and AI disclosure rules before posting.",
+  "fit_note": "Developer readers need implementation details, examples and limitations.",
+  "article_angle": "A step-by-step implementation guide to {topic}",
+  "readiness": "start",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "blogger.com",
+  "name": "Blogger",
+  "website_url": "https://www.blogger.com/",
+  "posting_url": "https://www.blogger.com/about/",
+  "kind": "owned_blog",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://support.google.com/blogger/answer/1623800?hl=en",
+   "https://www.blogger.com/about/"
+  ],
+  "how_to_post": [
+   "Sign in, create one clearly identified blog and choose its address.",
+   "Create a post with original useful content and preview it.",
+   "Set public visibility and publish or schedule after approval."
+  ],
+  "link_guidance": "A contextual source link can be added in the editor. Check the published HTML and visibility.",
+  "eligibility": "Use as a maintained publication, not a network of disposable blogs. A blog you control is owned media.",
+  "fit_note": "An optional owned publication when the business can maintain it.",
+  "article_angle": "A practical checklist for {audience} considering {topic}",
+  "readiness": "alternative",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "reddit.com",
+  "name": "Reddit",
+  "website_url": "https://www.reddit.com/",
+  "posting_url": "https://www.reddit.com/",
+  "kind": "community",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://support.reddithelp.com/hc/en-us/articles/28012014962580-How-do-I-keep-spam-out-of-my-community"
+  ],
+  "how_to_post": [
+   "Identify a relevant community and read its current rules and promotion threads.",
+   "Participate with a useful standalone explanation; disclose your relationship to the business.",
+   "Only include a link where that specific community permits it, then respond to discussion."
+  ],
+  "link_guidance": "Select the exact community/thread first. Some communities ban promotion entirely; a post without a permitted link is not a backlink.",
+  "eligibility": "Check topic fit, account requirements and moderator rules. There is no universal posting ratio or guaranteed acceptance.",
+  "fit_note": "Audience research and useful discussion where participation is welcome.",
+  "article_angle": "Discuss a practical question about {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "teletype.in",
+  "name": "Teletype",
+  "website_url": "https://teletype.in/",
+  "posting_url": "https://teletype.in/",
+  "kind": "article",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_recheck",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://teletype.in/about",
+   "https://journal.teletype.in/features"
+  ],
+  "how_to_post": [
+   "Create an account and an accurately named blog.",
+   "Write a public post with headings, useful examples and supporting links.",
+   "Preview and publish after review; recheck current free publishing terms."
+  ],
+  "link_guidance": "Use a relevant original-resource link and inspect the published post rather than assuming dofollow.",
+  "eligibility": "Official feature guidance describes free publishing; that guidance is older and monetization extras have separate terms.",
+  "fit_note": "A supplementary long-form explanation if the audience uses the platform.",
+  "article_angle": "{Topic} explained with a practical example",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "hashnode.com",
+  "name": "Hashnode",
+  "website_url": "https://hashnode.com/",
+  "posting_url": "https://hashnode.com/onboard",
+  "kind": "article",
+  "topics": [
+   "technology",
+   "software",
+   "developer"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://docs.hashnode.com/blogs/getting-started/creating-a-blog"
+  ],
+  "how_to_post": [
+   "Create an account and a blog on the free subdomain.",
+   "Write a technical post with headings, examples and suitable tags.",
+   "Set the original-source canonical when applicable, preview and publish."
+  ],
+  "link_guidance": "Point to the relevant original documentation or guide, not an unrelated sales page.",
+  "eligibility": "Use a real technical subject and check current plan limits or paid extras.",
+  "fit_note": "Suitable for practical technical learning and developer-facing services.",
+  "article_angle": "Building and evaluating {topic}: a practical walkthrough",
+  "readiness": "start",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "articleted.com",
+  "name": "ArticleTed",
+  "website_url": "https://articleted.com/",
+  "posting_url": "https://www.articleted.com/",
+  "kind": "article_directory",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "conditional_free",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://www.articleted.com/",
+   "https://www.articleted.com/submission-guidelines"
+  ],
+  "how_to_post": [
+   "Review the current guidelines and a relevant category, then register.",
+   "Write your own useful article; keep URLs out of the title and short description.",
+   "Preview the allowed in-article links and submit after final review."
+  ],
+  "link_guidance": "Guidelines allow three links in the article and require at least 800 characters; check current rules before writing.",
+  "eligibility": "Free publishing is advertised, but overly promotional material is excluded from the free route. No duplicate or rebranded articles.",
+  "fit_note": "An optional educational directory submission; evaluate recent category quality before investing.",
+  "article_angle": "A practical introduction to {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "sites.google.com",
+  "name": "Google Sites",
+  "website_url": "https://sites.google.com/",
+  "posting_url": "https://sites.google.com/",
+  "kind": "owned_resource",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [
+   "public_resource"
+  ],
+  "cost_status": "free_recheck",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://support.google.com/sites/answer/98081?hl=en",
+   "https://support.google.com/sites/answer/6372880?hl=en-GB"
+  ],
+  "how_to_post": [
+   "Use a permitted Google account to create a useful resource site.",
+   "Add original reference material, navigation and a contextual source link.",
+   "Publish and check the audience is public, subject to account administrator restrictions."
+  ],
+  "link_guidance": "This is an owned resource site rather than an editorial backlink. Check actual page visibility and links after publication.",
+  "eligibility": "Use only when a separate resource hub has a real purpose. Managed accounts may restrict public sharing; avoid duplicating the main website.",
+  "fit_note": "An optional organized resource for users, not a disposable link page.",
+  "article_angle": "A resource hub for learning about {topic}",
+  "readiness": "alternative",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "wordpress.com",
+  "name": "WordPress.com",
+  "website_url": "https://wordpress.com/",
+  "posting_url": "https://wordpress.com/",
+  "kind": "owned_blog",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://wordpress.com/support/plan-features/",
+   "https://wordpress.com/support/posts/"
+  ],
+  "how_to_post": [
+   "Create a site on the free plan and use its included address.",
+   "Choose Posts, add a new post, and write an original resource.",
+   "Preview public visibility and publish or schedule."
+  ],
+  "link_guidance": "Use the relevant source page in context. Verify the actual public post and its link attributes.",
+  "eligibility": "The free address is enough for this route; custom domains and other extras may cost money. Avoid duplicating the main website.",
+  "fit_note": "An alternative owned blog; choose a sustainable home for the series.",
+  "article_angle": "{Topic}: a decision guide for {audience}",
+  "readiness": "alternative",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "github.com",
+  "name": "GitHub",
+  "website_url": "https://github.com/",
+  "posting_url": "https://github.com/",
+  "kind": "code_resource",
+  "topics": [
+   "technology",
+   "software",
+   "developer"
+  ],
+  "regions": [],
+  "requirements": [
+   "public_code"
+  ],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+  ],
+  "how_to_post": [
+   "Publish an actual permitted code project, useful technical resource or reproducible example.",
+   "Write installation, usage, limitations and a relevant documentation link in its README.",
+   "Check that the repository and linked resource are publicly readable."
+  ],
+  "link_guidance": "A genuine project may reference its documentation. Empty repositories made only for links are not useful placements.",
+  "eligibility": "Requires a real public code/resource asset and rights to publish it.",
+  "fit_note": "Evidence of actual technical work, not a generic article posting site.",
+  "article_angle": "A reproducible example demonstrating {topic}",
+  "readiness": "start",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "linkedin.com",
+  "name": "LinkedIn Articles",
+  "website_url": "https://www.linkedin.com/",
+  "posting_url": "https://www.linkedin.com/article/new/",
+  "kind": "article",
+  "topics": [
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "professional"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://www.linkedin.com/help/linkedin/answer/a522427/publish-articles-on-linkedin?lang=en",
+   "https://www.linkedin.com/help/linkedin/answer/a522493"
+  ],
+  "how_to_post": [
+   "On desktop, choose Write article and select the correct author or managed Page.",
+   "Add a title, relevant cover and an evidence-based article; use the link tool for references.",
+   "Preview, publish after approval and check public article/profile visibility."
+  ],
+  "link_guidance": "Link to the appropriate case study or guide. Article visibility and link attributes require a logged-out check.",
+  "eligibility": "Use an authentic member or an authorized Page administrator. An owned Page does not equal independent endorsement.",
+  "fit_note": "A business-facing explanation for decision makers and peers.",
+  "article_angle": "How {audience} can evaluate {topic} before investing",
+  "readiness": "start",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "quora.com",
+  "name": "Quora",
+  "website_url": "https://www.quora.com/",
+  "posting_url": "https://www.quora.com/",
+  "kind": "answer",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://help.quora.com/hc/en-us/articles/9456583756180-Question-and-Answer-Policies"
+  ],
+  "how_to_post": [
+   "Find a real question the business can answer from experience.",
+   "Write a complete helpful answer directly on the page.",
+   "Disclose affiliation and add a source link only when it is part of the helpful answer."
+  ],
+  "link_guidance": "No link dumping: self-promotion must form part of a direct helpful response. A question URL must be selected before execution.",
+  "eligibility": "Community answers are not article submissions. Avoid invented questions, repetitive answers or paid promotion in a free plan.",
+  "fit_note": "A question-led explanation for people already seeking an answer.",
+  "article_angle": "Answer a genuine question about choosing {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "hackernoon.com",
+  "name": "HackerNoon",
+  "website_url": "https://hackernoon.com/",
+  "posting_url": "https://hackernoon.com/",
+  "kind": "editorial_article",
+  "topics": [
+   "technology",
+   "software",
+   "developer"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "conditional_free",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://help.hackernoon.com/more-faqs/is-it-true-that-anyone-can-submit-a-story",
+   "https://help.hackernoon.com/more-faqs"
+  ],
+  "how_to_post": [
+   "Create a writer account and choose Start Writing.",
+   "Prepare an original technology story with evidence and disclosure of affiliations.",
+   "Submit to editorial review and respond to requested edits; record the acceptance outcome."
+  ],
+  "link_guidance": "Use references that support the technical story; an editor decides what is published.",
+  "eligibility": "Individual writer submissions are free; branded business publishing has different paid terms. Acceptance is not guaranteed.",
+  "fit_note": "A substantial technology story for editorial consideration.",
+  "article_angle": "The trade-offs behind {topic}: what practitioners should test",
+  "readiness": "start",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "awarepakistan.com",
+  "name": "Aware Pakistan",
+  "website_url": "https://awarepakistan.com/",
+  "posting_url": "https://awarepakistan.com/submit/",
+  "kind": "editorial_article",
+  "topics": [
+   "education",
+   "business",
+   "technology",
+   "creative",
+   "society"
+  ],
+  "regions": [
+   "Pakistan"
+  ],
+  "requirements": [],
+  "cost_status": "unknown",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://awarepakistan.com/submit/",
+   "https://awarepakistan.com/contact/"
+  ],
+  "how_to_post": [
+   "Read the current submission form and originality rules.",
+   "Prepare a Pakistan-relevant original contribution with accurate author details.",
+   "Confirm that the intended non-promotional submission is free and that any source link is permitted before submitting."
+  ],
+  "link_guidance": "A visible submission form does not guarantee a backlink; ask the editor about the intended reference if rules are unclear.",
+  "eligibility": "The form screens originality and distinguishes promotional content. Free terms and link acceptance need confirmation.",
+  "fit_note": "An editorial route with local relevance, pending cost/link confirmation.",
+  "article_angle": "What {topic} could mean for {audience} in Pakistan",
+  "readiness": "research_first",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "tumblr.com",
+  "name": "Tumblr",
+  "website_url": "https://www.tumblr.com/",
+  "posting_url": "https://www.tumblr.com/",
+  "kind": "social_article",
+  "topics": [
+   "creative",
+   "design",
+   "lifestyle",
+   "travel",
+   "education",
+   "technology"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://help.tumblr.com/knowledge-base/getting-started-on-tumblr/",
+   "https://help.tumblr.com/knowledge-base/writing-posts/"
+  ],
+  "how_to_post": [
+   "Create an authentic blog and choose a new text or mixed-media post.",
+   "Combine original visuals with a useful explanation and relevant tags.",
+   "Preview its public visibility and publish or queue the post."
+  ],
+  "link_guidance": "Link to the fuller source resource where it helps the reader; do not assume ranking credit.",
+  "eligibility": "Choose a topic with a real visual or community audience. Basic posting and optional paid extras are distinct.",
+  "fit_note": "Useful for visual explanations, creative work and concise learning notes.",
+  "article_angle": "A visual explanation of {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "articlebiz.com",
+  "name": "ArticleBiz",
+  "website_url": "https://articlebiz.com/",
+  "posting_url": "https://articlebiz.com/submitArticle",
+  "kind": "article_directory",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_recheck",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://articlebiz.com/submitArticle",
+   "https://articlebiz.com/"
+  ],
+  "how_to_post": [
+   "Review a relevant category and current submission terms.",
+   "Enter author details, category and a useful article with no website URLs in the body.",
+   "Put the permitted website reference in the resource box, complete verification yourself and submit after approval."
+  ],
+  "link_guidance": "Current submission form allows at most two URLs in the resource box and none in the article body.",
+  "eligibility": "The supplied sheet calls this free; the visible form shows no submission fee, but confirm terms before spending writing time. Open article-directory placement is not independent authority.",
+  "fit_note": "A lower-priority educational submission after checking current category quality.",
+  "article_angle": "A beginner-friendly guide to {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "sooperarticles.com",
+  "name": "SooperArticles",
+  "website_url": "https://www.sooperarticles.com/",
+  "posting_url": "https://sooperarticles.com/write",
+  "kind": "article_directory",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "conditional_free",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://sooperarticles.com/write",
+   "https://sooperarticles.com/p/faq"
+  ],
+  "how_to_post": [
+   "Create one author account and review current author guidelines.",
+   "Write an original educational article in the appropriate category.",
+   "Submit for editorial review; confirm permitted author/resource links and track acceptance."
+  ],
+  "link_guidance": "Check the current author-link rules. Do not assume a commercial link or dofollow placement is included.",
+  "eligibility": "Free educational publishing is documented; business promotion packages may be paid. Use a real author and do not buy upgrades as part of a free plan.",
+  "fit_note": "Educational content only, with commercial promotion terms checked first.",
+  "article_angle": "Common mistakes to avoid when choosing {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "vocal.media",
+  "name": "Vocal",
+  "website_url": "https://vocal.media/",
+  "posting_url": "https://vocal.media/stories/new",
+  "kind": "article",
+  "topics": [
+   "general",
+   "creative",
+   "lifestyle",
+   "technology",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [
+   "stripe_eligible"
+  ],
+  "cost_status": "conditional_free",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://vocal.media/terms-of-use"
+  ],
+  "how_to_post": [
+   "Confirm the creator can legitimately connect a supported Stripe account.",
+   "Choose the free creator option, write an original story and select its community.",
+   "Review current link/editorial terms and submit for moderation."
+  ],
+  "link_guidance": "Inspect accepted story links separately; a free creator account does not establish their attributes or indexing.",
+  "eligibility": "Current terms require all creators to connect Stripe before submitting. Eligibility and payout-country support must be confirmed.",
+  "fit_note": "A narrative story when creator eligibility and audience fit are established.",
+  "article_angle": "The human side of {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "news.ycombinator.com",
+  "name": "Hacker News",
+  "website_url": "https://news.ycombinator.com/",
+  "posting_url": "https://news.ycombinator.com/submit",
+  "kind": "community_submission",
+  "topics": [
+   "technology",
+   "software",
+   "developer"
+  ],
+  "regions": [],
+  "requirements": [
+   "public_demo"
+  ],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://news.ycombinator.com/newsguidelines.html"
+  ],
+  "how_to_post": [
+   "Check whether the actual original project or article fits current guidelines.",
+   "Submit the original source with a factual title after it is available.",
+   "Use human-written discussion and answer questions; do not request votes.",
+   "Write the submission and comments yourself. Hacker News disallows generated or AI-edited text; this planning brief is not copy to paste there."
+  ],
+  "link_guidance": "Occasional relevant work is acceptable; promotion must not be the main use of the community.",
+  "eligibility": "Requires a genuinely interesting public demo or original technical asset. Review current rules before submitting.",
+  "fit_note": "An optional submission for an actual noteworthy technical artifact.",
+  "article_angle": "Share the original {topic} demonstration",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "flipboard.com",
+  "name": "Flipboard",
+  "website_url": "https://flipboard.com/",
+  "posting_url": "https://flipboard.com/",
+  "kind": "curation",
+  "topics": [
+   "general",
+   "business",
+   "technology",
+   "education",
+   "creative",
+   "travel",
+   "wellness"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_basic",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://about.flipboard.com/inside-flipboard/creators-guide-to-flipboard/"
+  ],
+  "how_to_post": [
+   "Create a public topical magazine.",
+   "Add genuinely useful sources with short original context.",
+   "Include the relevant client resource among suitable reading and check public visibility."
+  ],
+  "link_guidance": "This distributes links to source articles; it is not a new full article or independent editorial endorsement.",
+  "eligibility": "Publish the destination resource before adding it. Curate for readers rather than filling a magazine with promotional URLs.",
+  "fit_note": "Distribution of an existing useful article to a topical reading collection.",
+  "article_angle": "A reading list that helps {audience} understand {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ },
+ {
+  "id": "joinentre.com",
+  "name": "Entre",
+  "website_url": "https://joinentre.com/",
+  "posting_url": "https://joinentre.com/",
+  "kind": "professional_community",
+  "topics": [
+   "business",
+   "technology",
+   "software",
+   "professional"
+  ],
+  "regions": [],
+  "requirements": [],
+  "cost_status": "free_recheck",
+  "review_status": "guidance_reviewed",
+  "reviewed_at": "2026-09-14",
+  "review_sources": [
+   "https://joinentre.com/",
+   "https://status.joinentre.com/help-center/creating-content/create-content-post",
+   "https://status.joinentre.com/help-center/rules-guidelines/safety"
+  ],
+  "how_to_post": [
+   "Create an authentic professional account using the free entry option.",
+   "Choose a text or blog post and explain a useful professional lesson.",
+   "Use a relevant permitted reference, preview public visibility and participate in responses."
+  ],
+  "link_guidance": "Check current link and public-visibility behavior on the actual post. Keep optional cross-posting disabled unless specifically wanted.",
+  "eligibility": "Free entry and content types are documented; premium features and any paid promotion are separate.",
+  "fit_note": "A professional discussion or short blog post for relevant peers.",
+  "article_angle": "What professionals should consider when adopting {topic}",
+  "readiness": "supporting",
+  "current_da": null,
+  "current_dr": null,
+  "observed_link_rel": null,
+  "indexing_status": "not_checked"
+ }
+]

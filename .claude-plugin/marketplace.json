@@ -1,0 +1,8 @@
+{
+  "name": "beyondaliseo",
+  "description": "BeyondAliSEO’s SEO tools for AI assistants.",
+  "owner": { "name": "Ali" },
+  "plugins": [
+    { "name": "beyondaliseo", "source": "./plugins/beyondaliseo" }
+  ]
+}

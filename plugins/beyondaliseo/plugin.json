@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "beyondaliseo",
+  "version": "1.0.0",
+  "description": "Review SEO, compare competing pages and plan content and backlinks using the evidence available in your assistant.",
+  "author": { "name": "Ali", "url": "https://github.com/BeyondAli/beyondaliseo" },
+  "repository": "https://github.com/BeyondAli/beyondaliseo",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BeyondAliSEO",
+        "shortDescription": "SEO audits and content plans",
+        "longDescription": "Review a website or pasted page copy, compare competing pages, and get prioritized fixes with examples. Uses your assistant’s available tools and supplied evidence. No terminal, separate account or Python setup is required. The optional native crawler is distributed separately.",
+        "category": "Business & Operations",
+        "websiteURL": "https://github.com/BeyondAli/beyondaliseo",
+        "supportURL": "https://github.com/BeyondAli/beyondaliseo/issues",
+        "defaultPrompt": [
+          "Review my homepage and give me three SEO fixes I can verify.",
+          "Compare these two service pages and show where mine could answer customers better.",
+          "Suggest a title, opening paragraph and internal links for this article."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If BeyondAliSEO supports your work, please cite this repository."
+title: "BeyondAliSEO: AI SEO skill for website audits, content and backlinks"
+type: software
+version: 1.0.0
+authors:
+  - name: Ali
+repository-code: https://github.com/BeyondAli/beyondaliseo
+url: https://github.com/BeyondAli/beyondaliseo
+license: MIT
+keywords:
+  - SEO
+  - AI SEO skill
+  - answer engine optimization
+  - generative engine optimization
+  - website audits
+  - content strategy
+  - web crawling
+  - reputation
+  - backlinks

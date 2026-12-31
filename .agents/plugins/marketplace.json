@@ -1,0 +1,11 @@
+{
+  "name": "beyondaliseo",
+  "interface": { "displayName": "BeyondAliSEO" },
+  "plugins": [
+    {
+      "name": "beyondaliseo",
+      "source": { "source": "local", "path": "./plugins/beyondaliseo" },
+      "category": "Business & Operations"
+    }
+  ]
+}

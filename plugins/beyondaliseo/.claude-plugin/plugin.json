@@ -1,0 +1,8 @@
+{
+  "name": "beyondaliseo",
+  "version": "1.0.0",
+  "description": "Review website SEO and plan content and backlinks from pages or text. No terminal setup is required.",
+  "author": { "name": "Ali" },
+  "repository": "https://github.com/BeyondAli/beyondaliseo",
+  "license": "MIT"
+}

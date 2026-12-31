@@ -1,0 +1,7 @@
+{
+  "repository": "BeyondAli/beyondaliseo",
+  "description": "Open-source SEO skill for AI assistants. Audits, content, competitors, AI search and client reports, with its own crawler.",
+  "topics": ["seo", "ai-seo", "agent-skills", "claude-skills", "claude-code", "chatgpt", "codex", "technical-seo", "seo-audit", "seo-tools", "local-seo", "geo", "aeo", "web-crawler", "python"],
+  "social_preview": ".github/social-preview.png",
+  "note": "Suggested repository settings. This file does not change anything on GitHub."
+}
